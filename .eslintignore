@@ -1,0 +1,11 @@
+.next/
+node_modules/
+public/
+out/
+build/
+postcss.config.js
+tailwind.config.js
+next.config.mjs
+image-hosts.config.mjs
+.eslintrc.json
+eslint.config.cjs
